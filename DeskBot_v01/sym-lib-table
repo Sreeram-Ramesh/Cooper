@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "ProjAssets") (type "KiCad") (uri "/home/sreeram/Documents/CooperStation/Assets/PCA9685PW_Q900_118") (options "") (descr ""))
+)
